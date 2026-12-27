@@ -93,6 +93,15 @@
     .project h3 { font-size: 1.45rem; margin-top: 12px; }
     .project p { margin-top: 12px; }
     .project .actions { margin-top: auto; padding-top: 24px; }
+    .shop-feature { margin-top: 18px; }
+    .shop-feature .shop-note { color: var(--muted); font-size: .88rem; border-left: 2px solid #365473; padding-left: 13px; margin-top: 24px; }
+    .shop-gallery { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; align-items: start; min-width: 0; }
+    .shop-gallery figure { min-width: 0; margin: 0; }
+    .shop-gallery a { display: flex; align-items: center; justify-content: center; background: #0a1628; padding: 9px; aspect-ratio: 10/21; border: 1px solid var(--line); border-radius: 12px; transition: border-color .18s; }
+    .shop-gallery a:hover { border-color: var(--accent); }
+    .shop-gallery img { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 5px; }
+    .shop-gallery figcaption { color: var(--muted); font-size: .85rem; margin-top: 8px; text-align: center; }
+    .project-grid > .project:only-child { grid-column: 1/-1; }
     .stack-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
     .stack-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
     .stack-card h3 { font-size: 1.2rem; color: var(--accent); }
@@ -223,14 +232,30 @@
             </div>
           </div>
         </article>
-        <div class="project-grid">
-          <article class="project">
-            <span class="project-label">Loja virtual</span>
+        <article class="project-feature shop-feature">
+          <div>
+            <span class="project-label">Loja virtual · Projeto documentado</span>
             <h3>Loja JS Niterói</h3>
-            <p>Catálogo digital com gerenciamento de produtos, carrinho, seleção de tamanhos e encaminhamento de pedidos pelo WhatsApp.</p>
+            <p>Catálogo digital com gerenciamento de produtos, carrinho, seleção de tamanhos e encaminhamento de pedidos pelo WhatsApp. A interface foi desenvolvida com foco na experiência mobile.</p>
             <div class="tags"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">Netlify</span></div>
-            <div class="actions"><a class="btn btn-secondary" href="https://loja-js-niteroi.netlify.app/" target="_blank" rel="noopener noreferrer">Visitar projeto</a></div>
-          </article>
+            <p class="shop-note">Aplicação fora de operação no momento. Capturas da versão de novembro de 2026, quando o catálogo e a sacola estavam funcionando.</p>
+          </div>
+          <div class="shop-gallery" aria-label="Capturas da Loja JS Niterói">
+            <figure>
+              <a href="./loja-js-catalogo.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar captura do catálogo">
+                <img src="./loja-js-catalogo.png" alt="Catálogo mobile da loja com produtos, fotos, preços e opções" width="400" height="858" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Catálogo mobile</figcaption>
+            </figure>
+            <figure>
+              <a href="./loja-js-sacola.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar captura da sacola">
+                <img src="./loja-js-sacola.png" alt="Sacola com dois produtos, controle de quantidades, subtotal e botão para enviar pedido pelo WhatsApp" width="592" height="1036" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Sacola e pedido</figcaption>
+            </figure>
+          </div>
+        </article>
+        <div class="project-grid">
           <article class="project">
             <span class="project-label">Portal institucional · Em desenvolvimento</span>
             <h3>Portal DCE UFF</h3>
